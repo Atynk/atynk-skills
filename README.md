@@ -55,7 +55,7 @@ Do these first, especially if you are new to 802.1X or to this kind of tool.
 | Method | Wired PEAP (EAP-MSCHAPv2) with MAB fallback |
 | Model | Claude Haiku 5.5 for the final results |
 
-Five fault scenarios: wrong password, client 802.1X service stopped, untrusted server certificate, device without 802.1X, and port shut down. All five have passed on 0.4.14, one run each in separate sessions, not in a single sweep. Two answers ran over the skill's own 80-word limit. Version 1.0.0 is 0.4.14 with edits made for release, listed in the release notes. On 1.0.0 only the stopped-service scenario was rerun: it passed on diagnosis, but ran to 96 words and called a UTC time local. Every fail and fix is in [TEST-RESULTS.md](TEST-RESULTS.md).
+Five fault scenarios: wrong password, client 802.1X service stopped, untrusted server certificate, device without 802.1X, and port shut down. All five have passed on 0.4.14, one run each in separate sessions, not in a single sweep. Two answers ran over the skill's own 80-word limit. Version 1.0.0 is 0.4.14 with edits made for release, listed in the release notes. On 1.0.0 only the stopped-service scenario was rerun: it passed on diagnosis, but ran to 96 words and called a UTC time local. Every fail and fix is in [TEST-RESULTS.md](dot1x-troubleshoot/TEST-RESULTS.md).
 
 **Not tested:** EAP-TLS, a registered MAB device that should be allowed, a deliberate authorization deny, IOS XE, hardware switches, other vendors, other NAC products.
 
