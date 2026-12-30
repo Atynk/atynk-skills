@@ -1,5 +1,7 @@
 ![Atynk](assets/atynk-logo.jpg)
 
+> **Also in this repo:** [cisco-aci-endpoint-triage](cisco-aci-endpoint-triage/), an early preview for Cisco ACI reachability problems, tested on a simulator only.
+
 # dot1x-troubleshoot
 
 A skill for AI agents that troubleshoots wired 802.1X and MAB failures on Cisco switches.
